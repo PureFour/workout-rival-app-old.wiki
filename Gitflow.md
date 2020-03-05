@@ -1,0 +1,1 @@
+https://danielkummer.github.io/git-flow-cheatsheet/index.pl_PL.html
