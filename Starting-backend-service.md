@@ -5,7 +5,7 @@ If you doesn't have docker installed:
 - **Linux way** :
 1. apt install docker.io
 2. apt install docker-compose
-3. sudo systemclt start docker.service
+3. sudo systemctl start docker.service
 - **Windows way**:
 ### **Just don't use windows!!!**
 
