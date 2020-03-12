@@ -14,7 +14,7 @@ If you doesn't have docker installed:
 
 Starting steps: 
  1. clone git repository
- 2. `./build.sh`
+ 2. `./scripts/build.sh`
  3. `docker-compose up`\
 
 After that you'll have:
